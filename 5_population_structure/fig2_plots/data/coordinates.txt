@@ -1,0 +1,8 @@
+pop	lat	lon
+Jelenia_Góra	53.57213	18.1471
+Eddigehausen	51.588889	9.958333
+Paterzell	47.860833	11.05
+Lengenberg	51.335305	10.09666
+Wierzchlas	53.51725	18.12329
+Gößweinstein	49.768889	11.327222
+Dermbach	50.69	10.140278
