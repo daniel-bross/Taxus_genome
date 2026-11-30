@@ -1,0 +1,5 @@
+gene	contig	start	end	strand	span	product
+g1463	B346-h2-1	370793031	370857974	+	64944	XP_057818641.1 GDP-Man:Man(3)GlcNAc(2)-PP-Dol alpha-1,2-mannosyltransferase isoform X1 [Cryptomeria japonica]
+g35956	B346-h2-9	763741610	764054234	-	312625	sp|Q39371|3AP1_BRAOL Floral homeotic protein APETALA 1 OS=Brassica oleracea OX=3712 GN=AP1 PE=2 SV=1|XP_042031789.1 agamous-like MADS-box protein AGL11 [Salvia splendens]
+g8131	B346-h2-11	134040765	134141124	-	100360	XP_057841514.2 MADS-box transcription factor 23 [Cryptomeria japonica]|XP_057841514.2 MADS-box transcription factor 23 [Cryptomeria japonica]|XP_057841514.2 MADS-box transcription factor 23 [Cryptomeria japonica]
+g8132	B346-h2-11	134385023	134631495	+	246473	XP_057841514.2 MADS-box transcription factor 23 [Cryptomeria japonica]|XP_057841514.2 MADS-box transcription factor 23 [Cryptomeria japonica]|XP_057841514.2 MADS-box transcription factor 23 [Cryptomeria japonica]

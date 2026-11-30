@@ -1,0 +1,5 @@
+gene	contig	start	end	strand	span	role	product
+g1446	B236-h1-1	383945544	384009101	+	63558	control	XP_057818641.1 GDP-Man:Man(3)GlcNAc(2)-PP-Dol alpha-1,2-mannosyltransferase isoform X1 [Cryptomeria japonica]
+g34939	B236-h1-9	769301869	769492756	-	190888	candidate	XP_042031789.1 agamous-like MADS-box protein AGL11 [Salvia splendens]
+g8053	B236-h1-11	147436424	147554040	-	117617	candidate	XP_057841514.2 MADS-box transcription factor 23 [Cryptomeria japonica]
+g8054	B236-h1-11	147797746	148040813	+	243068	candidate	XP_057841514.2 MADS-box transcription factor 23 [Cryptomeria japonica]|XP_057841514.2 MADS-box transcription factor 23 [Cryptomeria japonica]|XP_057841514.2 MADS-box transcription factor 23 [Cryptomeria japonica]

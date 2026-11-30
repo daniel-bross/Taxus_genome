@@ -1,0 +1,5 @@
+haplotype	gtf	n_introns	max_intron	mean_intron	median_intron	q99_intron
+malehap1	mh1_tsebra_combined_renamed.gtf	159554	386452	7325	242	72251
+malehap2	mh2_tsebra_combined_renamed.gtf	161520	345888	7301	241	72360
+femalehap1	fh1_tsebra_combined_renamed.gtf	164583	345832	7241	237	71843
+femalehap2	fh2_tsebra_combined_renamed.gtf	160651	345884	7413	242	72797
