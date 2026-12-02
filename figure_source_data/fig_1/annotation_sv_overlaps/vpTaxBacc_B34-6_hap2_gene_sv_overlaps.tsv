@@ -1,0 +1,16 @@
+feature	sv	count	name	value
+exons	large_svs	235572	fraction	0.11923440520367418
+exons	small_svs	5045575	fraction	0.016621280318315862
+exons	snps	113697027	fraction	0.1961325187306873
+genes	large_svs	235572	fraction	0.273686835106383
+genes	small_svs	5045575	fraction	0.2932734929078014
+genes	snps	113697027	fraction	0.5340480939716312
+intergenic	large_svs	235572	fraction	0.7640781894299474
+intergenic	small_svs	5045575	fraction	0.8593912304447732
+intergenic	snps	113697027	fraction	0.8926311813403003
+introns	large_svs	235572	fraction	0.15654519640321818
+introns	small_svs	5045575	fraction	0.20766682442025555
+introns	snps	113697027	fraction	0.37175579744439186
+promotor	large_svs	235572	fraction	0.26276491439776756
+promotor	small_svs	5045575	fraction	0.41066445433290594
+promotor	snps	113697027	fraction	0.6185986876838374
