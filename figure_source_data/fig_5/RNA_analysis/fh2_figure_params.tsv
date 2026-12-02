@@ -1,0 +1,39 @@
+key	value
+HAP	fh2
+GENE_AGL11	g39147
+GENE_MADS	g8929 g8937
+GENE_PPA	
+DESEQ_JUNE_DIR	/path/to/Taxus_Publication/results/01_rnaseq_expression/FemaleHap2/run1/03_deseq2
+DESEQ_JULY_DIR	/path/to/Taxus_Publication/results/01_rnaseq_expression/FemaleHap2/run2/03_deseq2
+RNA_SAMPLE_SHEET	/path/to/Taxus_Publication/metadata/rna_sample_sheet.tsv
+PAIRED_TSV_4GENES	/path/to/Taxus_Publication/results/05_allele_fraction/fh2/03_paired_exon/fh2_paired_exon_hetDNA_cov10_plotted.tsv
+FIG_DIR	/path/to/Taxus_Publication/results/06_figure/figures
+FIG_PADJ	0.05
+FIG_LFC	1
+FIG_WIDTH_MM	180
+FIG_HEIGHT_MM	187.4
+FIG_DPI	600
+FIG_FONT_FAMILY	DejaVu Sans
+FIG_EXON_PAD	15
+FIG_AXIS_DIGITS	4
+FIG_TICK_MIN_FRAC	0.26
+FIG_ROW1_WEIGHT	0.992
+FIG_ROW2_WEIGHT	0.64
+FIG_AF_SEX	AGL11=male;MADS23-1=female;MADS23-2=female;Pyrophosphatase 4=female
+MOD_R	R/4.5.0
+R_LIBS_USER_DIR	/path/to/R/library/4.5.0
+PAIRED_TSV_PPA	
+EXONS_4GENES	/path/to/Taxus_Publication/02_dnaseq_variant_calling/data/fh2_exons.bed
+GENES_4GENES	/path/to/Taxus_Publication/02_dnaseq_variant_calling/data/fh2_genes.tsv
+EXONS_PPA	
+GENES_PPA	
+R_version	R version 4.5.0 (2025-04-11)
+ggplot2	4.0.3
+patchwork	1.3.2
+ggrepel	0.9.6
+node	pxhpc-fg-01-bs
+font_file	/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf
+font_file_italic	/path/to/Taxus_Publication/06_figure/fonts/DejaVuSans-Oblique.ttf
+date	2026-10-05
+n_sig_june	13
+n_sig_july	8

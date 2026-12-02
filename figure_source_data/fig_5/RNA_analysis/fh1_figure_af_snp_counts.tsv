@@ -1,0 +1,9 @@
+label	gene	sex	shown	n_positions	n_individual_snp	n_individuals
+AGL11	g34939	female	FALSE	0	0	0
+AGL11	g34939	male	TRUE	4	5	3
+Pyrophosphatase 4	g7677	female	TRUE	7	10	4
+Pyrophosphatase 4	g7677	male	FALSE	0	0	0
+MADS23-1	g8053	female	TRUE	8	11	2
+MADS23-1	g8053	male	FALSE	9	10	2
+MADS23-2	g8054	female	TRUE	6	9	4
+MADS23-2	g8054	male	FALSE	7	11	3
