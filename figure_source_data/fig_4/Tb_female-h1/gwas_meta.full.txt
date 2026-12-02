@@ -1,0 +1,12 @@
+n_total	320618584
+n_unplaced	352260
+n_zero_p	0
+n_kept_sig	89549
+n_kept_grid	1007445
+min_p	2.85962e-09
+min_p_rs	B236-h1-3_667936245_C_T
+min_p_chrom	B236-h1-3
+min_p_ps	667936245
+pkeep	0.0001
+xbin	2000000
+ybin	0.015
